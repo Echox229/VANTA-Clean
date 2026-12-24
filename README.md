@@ -1,19 +1,13 @@
 # ✦ VANTA Clean
 
-<p align="center">
-  <strong>VANTA CLEAN</strong><br>
-  <em>Mais controle. Menos arquivos desnecessários.</em>
-</p>
+**VANTA CLEAN**  
+*Mais controle. Menos arquivos desnecessários.*
 
-<p align="center">
-  Uma ferramenta de limpeza e manutenção do Windows, reunindo recursos essenciais em uma interface simples e organizada.
-</p>
+Uma ferramenta de limpeza e manutenção do Windows, reunindo recursos essenciais em uma interface simples e organizada.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-1.1.0-8B5CF6?style=for-the-badge" alt="Version 1.1.0">
-  <img src="https://img.shields.io/badge/Platform-Windows-3B82F6?style=for-the-badge" alt="Windows">
-  <img src="https://img.shields.io/badge/License-Proprietary-64748B?style=for-the-badge" alt="Proprietary License">
-</p>
+![Version](https://img.shields.io/badge/Version-1.1.0-8B5CF6?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-3B82F6?style=for-the-badge)
+![License](https://img.shields.io/badge/License-Proprietary-64748B?style=for-the-badge)
 
 ---
 
@@ -34,7 +28,17 @@ A interface do VANTA Clean foi organizada em seções para facilitar o acesso à
 - **Manutenção:** tarefas disponíveis e histórico de atividades.
 - **Sobre:** informações sobre o aplicativo.
 
-> Capturas de tela da interface serão adicionadas aqui.
+### Capturas de tela
+
+<!-- Adicione suas imagens aqui -->
+
+| Início | Ferramentas |
+|---|---|
+| ![Início](assets/home.png) | ![Ferramentas](assets/tools.png) |
+
+| Limpeza | Manutenção |
+|---|---|
+| ![Limpeza](assets/clean.png) | ![Manutenção](assets/maintenance.png) |
 
 ## ✧ Funcionalidades
 
@@ -82,7 +86,7 @@ Um botão para iniciar o fluxo centralizado de limpeza.
 
 1. Acesse a página de [Releases](https://github.com/Echox229/VANTA-Clean/releases).
 2. Baixe o instalador da versão mais recente.
-3. Execute `VANTA-Clean-Setup.exe` ou o nome do instalador publicado na versão.
+3. Execute o instalador publicado na versão.
 4. Siga as instruções exibidas pelo instalador.
 5. Abra o VANTA Clean.
 
@@ -132,6 +136,5 @@ Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
 
 <p align="center">
   <strong>VANTA CLEAN</strong><br>
-  <em>Seu Windows. Mais organizado.</em><br><br>
-  © 2026 Echox229. Todos os direitos reservados.
+  <em>Mais controle. Menos arquivos desnecessários.</em>
 </p>
